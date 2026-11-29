@@ -96,6 +96,9 @@
   heure: "19h"
   lieu: domicile
   adversaire: Giants
+  score_colts: 30
+  score_adversaire: 34
+  bilan: "3-9"
 - semaine: 13
   repos: true
 - semaine: 14
