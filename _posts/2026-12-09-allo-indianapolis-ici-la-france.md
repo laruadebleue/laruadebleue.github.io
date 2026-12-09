@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Allô, Indianapolis ? Ici la France"
-date: 2026-12-09 18:30:00 +0100
+date: 2026-12-09 17:50:00 +0100
 auteur: Ryder Lane
 categories: [autour]
 genre: Récit
