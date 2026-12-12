@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Colts @ Eagles : le retour de Steichen à Philadelphie"
+title: "Le retour de Steichen à Philadelphie"
 date: 2026-12-12 08:20:00 +0100
 auteur: Ryder Lane
 categories: [saison]
