@@ -106,6 +106,9 @@
   heure: "19h"
   lieu: exterieur
   adversaire: Eagles
+  score_colts: 27
+  score_adversaire: 0
+  bilan: "4-9"
 - semaine: 15
   date: 2026-12-20
   heure: "19h"
