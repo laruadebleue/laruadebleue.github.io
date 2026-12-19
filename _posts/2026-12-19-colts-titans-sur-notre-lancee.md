@@ -20,7 +20,7 @@ chapeau: "Deux mois après leur défaite 26-20 à Indianapolis, les Colts (4-9) 
 
 Il n’y a plus rien à jouer au classement. Mais il y a des matchs qu’on coche quand même dans le calendrier. Le 18 octobre, au Lucas Oil Stadium, les Titans repartaient avec leur première victoire de la saison : 26-20, trois ballons perdus, six sacks encaissés, un punt contré et ramené en touchdown, et 20 points pris dans le dernier quart-temps. Le lendemain, Chris Ballard était renvoyé et la braderie d’automne commençait. Ce match-là, on l’a encore en travers de la gorge.
 
-Dimanche, c’est le match retour. Et cette fois, ce sont les Colts qui arrivent avec un peu d’élan. Une défaite honorable contre les Giants, puis un 27-0 à Philadelphie qui a fait du bien à tout le monde. Anthony Richardson a enfin les clés, Jonathan Taylor a retrouvé ses jambes, et la défense a signé un très joli clean sheet.
+Dimanche, c’est le match retour. Et cette fois, ce sont les Colts qui arrivent avec un peu d’élan. Une défaite honorable contre les Giants, puis un 27-0 à Philadelphie qui a fait du bien à tout le monde. [Anthony Richardson](https://tailgate-news.com/articles/2547-colts-anthony-richardson-futur-franchise-quarterback) a enfin les clés, Jonathan Taylor a retrouvé ses jambes, et la défense a signé un très joli clean sheet.
 
 Reste la question qui fâche : est-ce qu’on est capables d’enchaîner ? Deux bons matchs, c’est une éclaircie. Trois, ça commence à ressembler à quelque chose. Mais pour la revanche, il faudra faire sans notre meilleur cornerback...
 
