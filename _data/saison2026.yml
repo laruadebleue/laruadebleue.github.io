@@ -118,7 +118,8 @@
   score_adversaire: 20
   bilan: "4-10"
 - semaine: 16
-  date_texte: "26 ou 27 déc."
+  date: 2026-12-26
+  heure: "22h30"
   lieu: domicile
   adversaire: Bengals
 - semaine: 17
