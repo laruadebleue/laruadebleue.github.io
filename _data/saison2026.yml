@@ -114,6 +114,9 @@
   heure: "19h"
   lieu: exterieur
   adversaire: Titans
+  score_colts: 14
+  score_adversaire: 20
+  bilan: "4-10"
 - semaine: 16
   date_texte: "26 ou 27 déc."
   lieu: domicile
