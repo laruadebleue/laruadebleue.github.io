@@ -122,6 +122,9 @@
   heure: "22h30"
   lieu: domicile
   adversaire: Bengals
+  score_colts: 23
+  score_adversaire: 41
+  bilan: "4-11"
 - semaine: 17
   date: 2027-01-03
   heure: "19h"
